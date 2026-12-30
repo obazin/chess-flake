@@ -65,7 +65,7 @@ Each project's `flake.nix` is ~10 lines:
   inputs.workspace.url = "github:obazin/chess-flake";
   outputs = { self, workspace }: {
     devShells = builtins.mapAttrs (system: lib: {
-      default = lib.bundles.rustShell { name = "pepsin"; };
+      default = lib.bundles.rustShell { name = "alexander"; };
     }) workspace.lib;
   };
 }
